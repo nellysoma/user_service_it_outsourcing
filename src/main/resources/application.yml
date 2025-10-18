@@ -1,0 +1,33 @@
+spring:
+  application:
+    name: userservice
+    
+  datasource:
+    url: jdbc:postgresql://localhost:5432/userdb
+    username: postgre
+    password: password
+    
+  jpa:
+    hibernate:
+      ddl-auto: update
+    
+    show-sql: true
+    
+    properties:
+      hibernate:
+        format_sql: true
+        
+  jackson:
+    serialization:
+      INDENT_OUTPUT: true
+      
+app:
+  jwt:
+    secret: 123456789@123456789
+    expiration-ms: 86400000 # 1 day
+      
+      
+server:
+    port: 8082
+      
+  
